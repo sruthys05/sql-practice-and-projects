@@ -6,19 +6,6 @@ End-to-end SQL project: raw Airbnb listings → data cleaning → descriptive & 
 
 ---
 
-## 🔑 Key Findings
-
-| # | Finding | Evidence |
-|---|---------|----------|
-| 1 | **Cleaning removed 186 of 6,110 rows (3%)**: duplicates, zero/NULL prices, extreme outliers (> $10k), missing borough. | `01_create_and_clean.sql` |
-| 2 | **Brooklyn has the most listings (2,243 – 37.9%)**, but **Manhattan is the priciest** (avg $165, median $130). | `02` Q2, `03` Q1 |
-| 3 | **Entire homes = 52% of supply** at ~$178/night; private rooms are 40% at ~$100; hotel rooms are rare (4%) but the most expensive (~$251). | `02` Q3 |
-| 4 | **Supply is concentrated in multi-listing hosts**: hosts with 2+ listings control **79.6%** of listings; just **42 "commercial" hosts (10+ listings) hold 1,723 listings (29.1%)**. | `03` Q3, `04` Q3 |
-| 5 | **Brooklyn (~$72M) and Manhattan (~$67M)** lead the estimated revenue proxy (price × booked nights); Bedford-Stuyvesant is the #1 neighbourhood (~$12.1M). | `03` Q4, `04` Q1 |
-| 6 | **Availability barely moves price**: average price is ~$138–$148 across all availability levels, so low availability doesn't imply a premium. | `02` Q7, `03` Q9 |
-| 7 | **22.8% of listings (1,350) have 0 available days** – likely inactive or blocked calendars; a clean-up candidate for a market-size estimate. | `02` Q7 |
-| 8 | **13.4% of listings require 30+ night stays**, so a sizeable slice behaves like a rental, not a short stay. | `02` Q10 |
-| 9 | **808 listings (13.6%) are "top performers"** (50+ reviews and 2+ reviews/month) vs **294 (5%) underperformers** (>300 days available, <0.5 reviews/month). | `04` Q4 |
 
 ![Dashboard preview](dashboard/dashboard_preview.png)
 
