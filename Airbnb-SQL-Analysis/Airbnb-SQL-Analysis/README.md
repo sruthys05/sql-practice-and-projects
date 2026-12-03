@@ -1,4 +1,4 @@
-# 🏠 Airbnb Listings – SQL Analysis & Dashboard
+# Listings – SQL Analysis & Dashboard
 
 End-to-end SQL project: raw Airbnb listings → data cleaning → descriptive & advanced analysis → reusable views → Power BI dashboard.
 
