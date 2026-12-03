@@ -3,7 +3,7 @@
 `airbnb_dashboard.pbix` is **not** included in this repo yet (a .pbix can only be authored in Power BI Desktop).
 `dashboard_preview.png` is a mock-up rendered from the SQL views to show the intended layout. Replace it with a real screenshot after you build the report.
 
-## Build in ~15 minutes
+## Setup
 1. Power BI Desktop → **Get Data** → connect to your database (or import the CSV exports of the views).
 2. Load: `v_borough_summary`, `v_room_type_performance`, `v_neighbourhood_ranking`, `v_host_summary`, `v_listing_quality`, and `listings`.
 3. Build the visuals:
